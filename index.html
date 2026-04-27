@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html class="light" lang="vi">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>DHV Perfum | Trang Chủ</title>
+     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src ="../JAVASCRIPT/header.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="../CSS/csschung.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<header id="main-header" class="fixed top-0 w-full z-50 transition-all duration-500 bg-transparent py-2">
+    <div class="flex justify-between items-center px-6 md:px-12 py-2 max-w-[1920px] mx-auto transition-all duration-500" id="header-container">
+        
+        <div class="flex items-center gap-12">
+            <a class="flex items-center nav-item" href="../HTML/trangchu.html">
+                <img src="../IMAGES/logo.png" alt="DHV PERFUM" id="header-logo"
+                     class="h-12 md:h-14 w-auto object-contain transition-all duration-500 hover:scale-105">
+            </a>
+
+            <nav class="hidden lg:flex gap-8 items-center">
+                <a class="text-amber-700 border-b border-amber-700/30 font-sans text-[10px] tracking-widest uppercase hover:text-amber-600 transition-colors duration-500" href="../HTML/trangchu.html">TRANG CHỦ</a>
+                <a class="text-stone-600 font-sans text-[10px] tracking-widest uppercase hover:text-amber-600 transition-colors duration-500" href="../HTML/danhsachsanpham.html">SẢN PHẨM</a>
+                <a class="text-stone-600 font-sans text-[10px] tracking-widest uppercase hover:text-amber-600 transition-colors duration-500" href="../HTML/vechungtoi.html">VỀ CHÚNG TÔI</a>
+                <a class="text-stone-600 font-sans text-[10px] tracking-widest uppercase hover:text-amber-600 transition-colors duration-500" href="../HTML/bosuutap.html">BỘ SƯU TẬP</a>
+                <a class="text-stone-600 font-sans text-[10px] tracking-widest uppercase hover:text-amber-600 transition-colors duration-500" href="../HTML/lienhe.html">LIÊN HỆ</a>
+            </nav>
+        </div>
+
+        <div class="flex items-center gap-4 md:gap-6">
+            <div class="relative flex items-center">
+                <input id="search-input" type="text" placeholder="Tìm kiếm..." class="w-0 opacity-0 transition-all duration-300 focus:ring-0 text-sm bg-transparent px-2 outline-none">
+                <button id="search-btn" class="text-stone-600 hover:text-amber-600 transition-colors">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+            </div>
+
+            <div class="relative group hidden md:block">
+                <button class="text-stone-500 hover:text-amber-700 transition-colors duration-500 mt-1">
+                    <span class="material-symbols-outlined">person</span>
+                </button>
+                <div class="absolute right-0 mt-3 w-40 bg-white border border-stone-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                    <a href="./dangnhap.html" class="block px-4 py-3 text-[11px] tracking-widest uppercase text-stone-600 hover:bg-stone-100 hover:text-amber-700">Đăng nhập</a>
+                    <a href="./dangkythanhvien.html" class="block px-4 py-3 text-[11px] tracking-widest uppercase text-stone-600 hover:bg-stone-100 hover:text-amber-700">Đăng ký</a>
+                </div>
+            </div>
+
+            <button id="cart-btn" class="text-stone-600 hover:text-amber-600 transition-all duration-300">
+                <span class="material-symbols-outlined">shopping_bag</span>
+            </button>
+
+            <button id="mobile-menu-btn" class="lg:hidden text-stone-600 hover:text-amber-600 transition-all">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-sidebar" class="fixed inset-0 bg-black/50 z-[60] opacity-0 pointer-events-none transition-all duration-500">
+        <div class="absolute right-0 top-0 h-full w-[75%] bg-white p-8 flex flex-col gap-8 shadow-2xl translate-x-full transition-transform duration-500" id="sidebar-content">
+            <div class="flex justify-between items-center border-b pb-4">
+                <span class="font-serif italic text-lg">DHV Atelier</span>
+                <button id="close-sidebar" class="text-stone-500"><span class="material-symbols-outlined">close</span></button>
+            </div>
+            <nav class="flex flex-col gap-6">
+                <a href="../HTML/trangchu.html" class="text-sm tracking-widest uppercase text-amber-700 font-bold">Trang Chủ</a>
+                <a href="../HTML/danhsachsanpham.html" class="text-sm tracking-widest uppercase text-stone-600">Sản Phẩm</a>
+                <a href="../HTML/vechungtoi.html" class="text-sm tracking-widest uppercase text-stone-600">Về Chúng Tôi</a>
+                <a href="../HTML/bosuutap.html" class="text-sm tracking-widest uppercase text-stone-600">Bộ Sưu Tập</a>
+                <a href="../HTML/lienhe.html" class="text-sm tracking-widest uppercase text-stone-600">Liên Hệ</a>
+            </nav>
+            <div class="mt-auto border-t pt-6 flex flex-col gap-4">
+                <a href="./dangnhap.html" class="text-xs tracking-[0.2em] uppercase text-stone-500">Đăng nhập</a>
+                <a href="./dangkythanhvien.html" class="text-xs tracking-[0.2em] uppercase text-stone-500">Đăng ký</a>
+            </div>
+        </div>
+    </div>
+</header>
+<main class="pt-32 min-h-screen max-w-[1920px] mx-auto px-12 pb-24">
+<!-- Luxurious Hero Carousel -->
+<section class="relative h-screen w-screen overflow-hidden bg-black -mt-28 left-0">
+    <div id="hero-slider" class="flex w-[300%] h-full transition-transform duration-700 ease-in-out">
+        
+        <div class="w-screen h-full flex-shrink-0 relative">
+            <video id="heroVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover opacity-80">
+                <source src="../VIDEOS/VIDEOGIOITHIEU.mp4" type="video/mp4">
+            </video>
+            
+            <div class="absolute bottom-24 left-12 z-10 text-white">
+                <p class="text-xs tracking-[0.4em] mb-4 font-light opacity-80">APRIL 2026 | PERFUM ATELIER</p>
+                <h1 class="text-4xl font-serif italic border-b border-white/30 pb-6 inline-block tracking-widest">KHÁM PHÁ</h1>
+            </div>
+
+            <div class="absolute bottom-12 right-12 z-20 flex items-center gap-6 bg-black/20 backdrop-blur-xl px-8 py-4 rounded-full border border-white/10">
+                <button id="playPauseBtn" class="text-white hover:text-amber-500 transition-all">
+                    <span class="material-symbols-outlined" id="playIcon">pause</span>
+                </button>
+                <div class="h-6 w-[1px] bg-white/20"></div>
+                <button id="muteBtn" class="text-white hover:text-amber-500 transition-all">
+                    <span class="material-symbols-outlined" id="muteIcon">volume_off</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="w-screen h-full flex-shrink-0 relative">
+            <img src="../IMAGES/SLIDE8.jpg" class="absolute inset-0 w-full h-full object-cover z-0">
+            <div class="absolute bottom-24 left-12 z-10 text-white">
+                <h1 class="text-4xl font-serif italic border-b border-white/30 pb-6 inline-block tracking-widest">BỘ SƯU TẬP</h1>
+            </div>
+        </div>
+
+        <div class="w-screen h-full flex-shrink-0 relative">
+            <img src="../IMAGES/SLIDE7.jpg" class="absolute inset-0 w-full h-full object-cover z-0">
+            <div class="absolute bottom-24 left-12 z-10 text-white">
+                <h1 class="text-4xl font-serif italic border-b border-white/30 pb-6 inline-block tracking-widest">TINH TÚY</h1>
+            </div>
+        </div>
+    </div>
+
+    <button id="prevBtn" class="absolute left-8 top-1/2 -translate-y-1/2 z-50 bg-white/10 hover:bg-white/30 p-4 rounded-full backdrop-blur-md text-white border border-white/20">
+        <span class="material-symbols-outlined">chevron_left</span>
+    </button>
+    <button id="nextBtn" class="absolute right-8 top-1/2 -translate-y-1/2 z-50 bg-white/10 hover:bg-white/30 p-4 rounded-full backdrop-blur-md text-white border border-white/20">
+        <span class="material-symbols-outlined">chevron_right</span>
+    </button>
+</section>
+<!-- Sản phẩm nổi bật -->
+ <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+        
+        <div class="mb-20 text-center relative">
+            <h2 class="font-headline text-6xl md:text-8xl text-stone-100 absolute inset-0 -top-10 select-none uppercase">Essence</h2>
+            <p class="relative z-10 text-[10px] tracking-[0.5em] text-amber-700 uppercase mb-4">The Selection</p>
+            <h3 class="relative z-10 font-headline text-4xl text-stone-900">Sản Phẩm Nổi Bật</h3>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-8">
+            
+            <div class="md:col-span-3 md:row-span-2 group relative overflow-hidden bg-stone-100">
+                <div class="aspect-square overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110">
+                </div>
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-center items-center gap-6">
+                    <h4 class="font-headline text-4xl text-white">Azure Oud</h4>
+                    <div class="flex gap-8">
+                        <button class="text-white text-[10px] tracking-[0.2em] uppercase border-b border-white/50 hover:border-white pb-1">Mua ngay</button>
+                        <button class="text-white text-[10px] tracking-[0.2em] uppercase border-b border-white/50 hover:border-white pb-1">Chi tiết</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-3 group">
+                <div class="aspect-[16/9] bg-stone-100 overflow-hidden mb-4 relative">
+                    <img src="https://images.unsplash.com/photo-1543473448-f1744167f744?w=600" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-white/60 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col items-center justify-center gap-4">
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Giỏ hàng</button>
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Xem thêm</button>
+                    </div>
+                </div>
+                <h4 class="font-headline text-xl">L'Ethereal</h4>
+            </div>
+
+            <div class="md:col-span-3 group">
+                <div class="aspect-[16/9] bg-stone-100 overflow-hidden mb-4 relative">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=600" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-white/60 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col items-center justify-center gap-4">
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Giỏ hàng</button>
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Xem thêm</button>
+                    </div>
+                </div>
+                <h4 class="font-headline text-xl">Golden Embers</h4>
+            </div>
+
+            <div class="md:col-span-2 group">
+                <div class="aspect-[3/4] bg-stone-100 overflow-hidden mb-4 relative">
+                    <img src="https://images.unsplash.com/photo-1590736704728-f4730bb3c370?w=600" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-white/60 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col items-center justify-center gap-4">
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Giỏ hàng</button>
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Xem thêm</button>
+                    </div>
+                </div>
+                <h4 class="font-headline text-xl">Velvet Rose</h4>
+            </div>
+
+            <div class="md:col-span-2 group">
+                <div class="aspect-[3/4] bg-stone-100 overflow-hidden mb-4 relative">
+                    <img src="https://images.unsplash.com/photo-1557170334-a9632e77c6e4?w=600" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-white/60 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col items-center justify-center gap-4">
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Giỏ hàng</button>
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Xem thêm</button>
+                    </div>
+                </div>
+                <h4 class="font-headline text-xl">Silk Musk</h4>
+            </div>
+
+            <div class="md:col-span-2 group">
+                <div class="aspect-[3/4] bg-stone-100 overflow-hidden mb-4 relative">
+                    <img src="https://images.unsplash.com/photo-1588413230747-0d703110901e?w=800" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-white/60 opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col items-center justify-center gap-4">
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Giỏ hàng</button>
+                        <button class="text-amber-900 text-[9px] tracking-[0.2em] uppercase font-medium">Xem thêm</button>
+                    </div>
+                </div>
+                <h4 class="font-headline text-xl">Santal Noir</h4>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!--chuyển động-->
+<section class="py-32 bg-[#FAF9F6] overflow-hidden">
+    
+    <div class="relative mb-[-4vw] z-20 pointer-events-none">
+        <div class="flex whitespace-nowrap animate-marquee-reverse">
+            <span class="font-headline text-[10vw] uppercase text-transparent stroke-amber-600/30 stroke-2 px-10 italic">The Golden Essence — Crafting Silence — The Golden Essence — Crafting Silence</span>
+        </div>
+    </div>
+
+    <div class="relative z-10 flex gap-8 whitespace-nowrap animate-marquee py-12">
+        <div class="inline-block w-[350px] aspect-[4/5] bg-white p-4 shadow-xl border border-stone-100">
+            <img src="https://images.unsplash.com/photo-1616984268282-386612745304?w=600" class="w-full h-full object-cover">
+        </div>
+        <div class="inline-block w-[450px] aspect-video bg-white p-4 shadow-xl border border-stone-100 mt-12">
+            <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=800" class="w-full h-full object-cover">
+        </div>
+        <div class="inline-block w-[350px] aspect-[4/5] bg-white p-4 shadow-xl border border-stone-100 -mt-8">
+            <img src="https://images.unsplash.com/photo-1592914610354-fd354ea45e48?w=600" class="w-full h-full object-cover">
+        </div>
+        <div class="inline-block w-[400px] aspect-square bg-white p-4 shadow-xl border border-stone-100 mt-4">
+            <img src="https://images.unsplash.com/photo-1615484477778-ca3b77940c25?w=600" class="w-full h-full object-cover">
+        </div>
+        <div class="inline-block w-[350px] aspect-[4/5] bg-white p-4 shadow-xl border border-stone-100">
+            <img src="https://images.unsplash.com/photo-1616984268282-386612745304?w=600" class="w-full h-full object-cover">
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-16 flex flex-col md:flex-row justify-between items-end gap-10">
+        <div class="max-w-md">
+            <h4 class="font-headline text-4xl text-stone-900 mb-4">Không gian của những giấc mơ <span class="text-amber-700 italic">được chưng cất.</span></h4>
+            <p class="text-stone-500 font-light text-sm tracking-widest">Mỗi khung hình, mỗi nốt hương là một lời mời gọi bước chân vào thế giới của DHV Perfum.</p>
+        </div>
+        <a href="../HTML/bosuutap.html" class="group flex items-center gap-6 border-b border-amber-800 pb-2 w-fit decoration-transparent">
+    <span class="text-[11px] tracking-[0.5em] uppercase text-amber-900 font-bold">Xem tất cả bộ sưu tập</span>
+    <span class="material-symbols-outlined text-amber-900 group-hover:translate-x-3 transition-transform">east</span>
+</a>
+    </div>
+</section>
+
+<style>
+    /* CSS cho chữ và ảnh chạy vô tận */
+    @keyframes marquee {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(-50%); }
+    }
+    @keyframes marquee-reverse {
+        0% { transform: translateX(-50%); }
+        100% { transform: translateX(0); }
+    }
+    .animate-marquee {
+        display: flex;
+        animation: marquee 40s linear infinite; /* 40 giây cho nó cực kỳ chậm */
+    }
+    .animate-marquee-reverse {
+        display: flex;
+        animation: marquee-reverse 60s linear infinite;
+    }
+    /* Tạo hiệu ứng chữ rỗng (Outline) */
+    .stroke-amber-600\/30 {
+        -webkit-text-stroke: 1px rgba(180, 130, 50, 0.3);
+    }
+</style>
+<!--Bố cục khác-->
+<section class="py-32 bg-[#F5F2ED] overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center gap-20">
+            
+            <div class="w-full lg:w-1/2 relative">
+                <div class="relative z-10 w-4/5 aspect-[3/4] overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1615484477778-ca3b77940c25?w=800" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-12 -right-4 w-1/2 aspect-square z-20 overflow-hidden border-[12px] border-[#F5F2ED] shadow-xl">
+                    <img src="https://images.unsplash.com/photo-1592914610354-fd354ea45e48?w=500" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -left-12 top-1/2 -translate-y-1/2 -rotate-90 hidden md:block">
+                    <span class="text-[40px] font-headline text-stone-300/40 tracking-[0.2em] uppercase whitespace-nowrap select-none">Personalized Scent</span>
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 space-y-10">
+                <div class="space-y-4">
+                    <p class="text-[10px] tracking-[0.6em] text-amber-700 uppercase font-medium">Bản sắc riêng biệt</p>
+                    <h3 class="font-headline text-5xl text-stone-900 leading-[1.1]">Tìm mùi hương <br> <span class="italic font-light text-amber-800">thuộc về linh hồn bạn.</span></h3>
+                </div>
+                
+                <p class="text-stone-500 font-light leading-relaxed max-w-md">
+                    Mỗi người là một bản thể duy nhất. Đừng chọn nước hoa theo xu hướng, hãy để chúng tôi giúp bạn tìm thấy nốt hương kể câu chuyện của chính mình qua bài trắc nghiệm khứu giác độc quyền.
+                </div>
+
+                <div class="pt-6">
+    <a href="./huongdanchonmui.html" 
+       class="relative group overflow-hidden border border-amber-800/30 px-12 py-5 transition-all duration-500 flex inline-flex items-center justify-center cursor-pointer min-w-[320px] white-space-nowrap">
+        
+        <span class="absolute inset-0 w-0 bg-amber-800 transition-all duration-500 ease-out group-hover:w-full"></span>
+        
+        <span class="relative z-10 text-[10px] tracking-[0.3em] uppercase text-amber-900 group-hover:text-white transition-colors duration-500 font-bold leading-none flex items-center justify-center">
+            Bắt đầu hành trình
+        </span>
+    </a>
+</div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- Scent Profile -->
+<section class="bg-surface-container-low py-32 px-12">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="relative">
+<div class="aspect-square bg-surface-container-high relative overflow-hidden">
+<img alt="Nghệ thuật phân tử" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOzhZFLB74SCLEunkFdti_DO4WJP5BMhef-kU5ipAv1Djhja8jb1JyeD1-XgI4_45082qo3PKLl6COOm2EfMLJBHWz0aW_xHM4gkNYmNlkYnjyiGr3MbLTtJ7H2M5o-jGAi7VQSzq1qNem1i5202bmc80ywxCBIECWBvaGjgsPjXS8HbPosPUISZqqbwk97R3S7S_inNXVL7KExsIPa54dFFh7NgcV4pkOvzHiUAqInR17p79QfjoCmW3_Q-REgoLYDkiqjKseSS8"/>
+<div class="absolute inset-0 border-[24px] border-surface"></div>
+</div>
+<div class="absolute -bottom-12 -right-12 glass-nav bg-surface/80 p-12 max-w-xs shadow-xl">
+<h4 class="font-headline text-2xl mb-4 italic">Bí Mật Của Nhà Giả Kim</h4>
+<p class="font-body text-xs leading-relaxed text-on-surface-variant uppercase tracking-widest">Sản xuất số lượng giới hạn từ năm 1924. Không sử dụng hương liệu tổng hợp.</p>
+</div>
+</div>
+<div class="pl-0 lg:pl-12">
+<span class="font-label text-xs tracking-widest text-primary mb-4 block uppercase">Nghề Thủ Công Của Chúng Tôi</span>
+<h2 class="font-headline text-5xl text-on-surface mb-10 leading-tight">Trải Nghiệm <br/>Tinh Khiết</h2>
+<div class="space-y-8">
+<div class="pb-8 border-b border-outline-variant/30">
+<h5 class="font-headline text-xl mb-2">Hương Đầu</h5>
+<p class="font-body text-sm text-on-surface-variant">Ấn tượng tức thì. Hương cam chanh rực rỡ, aldehydes tươi mát hoặc thảo mộc thơm lành khiêu vũ trên làn da trong 30 phút đầu tiên.</p>
+</div>
+<div class="pb-8 border-b border-outline-variant/30">
+<h5 class="font-headline text-xl mb-2">Hương Giữa</h5>
+<p class="font-body text-sm text-on-surface-variant">Tâm hồn của nước hoa. Hương hoa nồng nàn và các điểm nhấn gia vị nở rộ khi nốt hương đầu tan đi, kéo dài trong vài giờ.</p>
+</div>
+<div>
+<h5 class="font-headline text-xl mb-2">Hương Cuối</h5>
+<p class="font-body text-sm text-on-surface-variant">Ký ức đọng lại. Hương gỗ ấm, hổ phách sâu lắng và xạ hương mềm mại tạo nên chiều sâu và giữ chân mùi hương suốt cả ngày.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<div class="max-w-7xl mx-auto px-6">
+    <div class="h-[1px] w-full bg-gradient-to-r from-transparent via-amber-200 to-transparent"></div>
+</div>
+
+<section class="py-20 bg-[#F2EFE9] relative overflow-hidden"> <div class="absolute -top-10 -left-10 w-40 h-40 border border-amber-600/10 rounded-full"></div>
+
+    <div class="max-w-4xl mx-auto px-6">
+        <div class="text-center mb-10">
+            <p class="text-[9px] tracking-[0.5em] text-amber-700 uppercase font-bold">The Echoes</p>
+        </div>
+
+        <div class="relative h-[220px]">
+            <div class="testimonial-item absolute inset-0 flex flex-col items-center opacity-0 transition-all duration-700 translate-y-4" id="t-1">
+                <div class="w-14 h-14 rounded-full border border-amber-600/20 p-1 mb-4 bg-white">
+                    <img src="https://i.pravatar.cc/150?u=he" class="w-full h-full rounded-full object-cover grayscale">
+                </div>
+                <h3 class="font-headline text-lg md:text-xl text-stone-800 italic font-light max-w-xl text-center leading-relaxed px-4">
+                    "Một trải nghiệm khứu giác tuyệt vời, hương thơm lưu lại như một lời thì thầm của thời gian."
+                </h3>
+                <p class="mt-4 text-[9px] tracking-[0.3em] text-amber-900 uppercase font-bold">Phạm Nguyễn Kim Hệ</p>
+            </div>
+
+            <div class="testimonial-item absolute inset-0 flex flex-col items-center opacity-0 transition-all duration-700 translate-y-4" id="t-2">
+                <div class="w-14 h-14 rounded-full border border-amber-600/20 p-1 mb-4 bg-white">
+                    <img src="https://i.pravatar.cc/150?u=duyen" class="w-full h-full rounded-full object-cover grayscale">
+                </div>
+                <h3 class="font-headline text-lg md:text-xl text-stone-800 italic font-light max-w-xl text-center leading-relaxed px-4">
+                    "Thiết kế chai quá sang trọng, còn mùi hương thì thực sự là một đẳng cấp khác biệt."
+                </h3>
+                <p class="mt-4 text-[9px] tracking-[0.3em] text-amber-900 uppercase font-bold">Mỹ Duyên</p>
+            </div>
+
+            <div class="testimonial-item absolute inset-0 flex flex-col items-center opacity-0 transition-all duration-700 translate-y-4" id="t-3">
+                <div class="w-14 h-14 rounded-full border border-amber-600/20 p-1 mb-4 bg-white">
+                    <img src="https://i.pravatar.cc/150?u=hue" class="w-full h-full rounded-full object-cover grayscale">
+                </div>
+                <h3 class="font-headline text-lg md:text-xl text-stone-800 italic font-light max-w-xl text-center leading-relaxed px-4">
+                    "Mùi hương tinh tế, không nồng gắt mà cứ lẩn quất, dịu dàng và đầy mê hoặc."
+                </h3>
+                <p class="mt-4 text-[9px] tracking-[0.3em] text-amber-900 uppercase font-bold">Kim Huệ</p>
+            </div>
+
+            <div class="testimonial-item absolute inset-0 flex flex-col items-center opacity-0 transition-all duration-700 translate-y-4" id="t-4">
+                <div class="w-14 h-14 rounded-full border border-amber-600/20 p-1 mb-4 bg-white">
+                    <img src="https://i.pravatar.cc/150?u=vy" class="w-full h-full rounded-full object-cover grayscale">
+                </div>
+                <h3 class="font-headline text-lg md:text-xl text-stone-800 italic font-light max-w-xl text-center leading-relaxed px-4">
+                    "Dịch vụ tư vấn mùi hương cá nhân thực sự làm tôi ấn tượng. Rất chuyên nghiệp!"
+                </h3>
+                <p class="mt-4 text-[9px] tracking-[0.3em] text-amber-900 uppercase font-bold">Thúy Vy</p>
+            </div>
+        </div>
+
+        <div class="flex justify-center gap-2 mt-6">
+            <span class="dot w-1 h-1 rounded-full bg-stone-300 transition-all duration-500"></span>
+            <span class="dot w-1 h-1 rounded-full bg-stone-300 transition-all duration-500"></span>
+            <span class="dot w-1 h-1 rounded-full bg-stone-300 transition-all duration-500"></span>
+            <span class="dot w-1 h-1 rounded-full bg-stone-300 transition-all duration-500"></span>
+        </div>
+    </div>
+    <script>
+    let current = 0;
+    const items = document.querySelectorAll('.testimonial-item');
+    const dots = document.querySelectorAll('.dot');
+
+    function showTestimonial(index) {
+        items.forEach((item, i) => {
+            item.classList.add('opacity-0', 'translate-y-4');
+            item.classList.remove('opacity-100', 'translate-y-0');
+            dots[i].classList.replace('bg-amber-700', 'bg-stone-300');
+            dots[i].style.width = '6px';
+        });
+
+        items[index].classList.remove('opacity-0', 'translate-y-4');
+        items[index].classList.add('opacity-100', 'translate-y-0');
+        dots[index].classList.replace('bg-stone-300', 'bg-amber-700');
+        dots[index].style.width = '20px'; // Dot dài ra nhìn cho sang
+    }
+
+    function nextTestimonial() {
+        current = (current + 1) % items.length;
+        showTestimonial(current);
+    }
+
+    // Chạy lần đầu
+    showTestimonial(0);
+    // Tự động chuyển sau 5 giây
+    setInterval(nextTestimonial, 3000);
+</script>
+</section>
+</main>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const searchBtn = document.getElementById('search-btn');
+    const searchInput = document.getElementById('search-input');
+    
+    // 1. Xử lý trượt thanh Search (Trang nào cũng có)
+    if (searchBtn && searchInput) {
+        searchBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            // Đổi w-48 thành w-64 để khớp với CSS khung hình chữ nhật
+            searchInput.classList.toggle('w-64');
+            searchInput.classList.toggle('opacity-100');
+            if (searchInput.classList.contains('w-64')) searchInput.focus();
+        });
+    }
+
+    // 2. Xử lý Lọc & Sắp xếp (Chỉ chạy nếu có product-grid - Thường là trang Sản phẩm)
+    const productGrid = document.getElementById('product-grid');
+    if (productGrid) {
+        const checkboxes = document.querySelectorAll('.filter-checkbox');
+        const sortSelect = document.getElementById('sort-price');
+
+        function updateApp() {
+            const query = searchInput.value.toLowerCase().trim();
+            const products = Array.from(document.querySelectorAll('.product-card'));
+            
+            const selNotes = Array.from(checkboxes).filter(c => c.checked && ['wood', 'floral', 'musk'].includes(c.value)).map(c => c.value);
+            const selGenders = Array.from(checkboxes).filter(c => c.checked && ['female', 'male', 'unisex'].includes(c.value)).map(c => c.value);
+
+            let count = 0;
+            products.forEach(p => {
+                const name = p.querySelector('h3').innerText.toLowerCase();
+                const mNote = selNotes.length === 0 || selNotes.includes(p.dataset.note);
+                const mGender = selGenders.length === 0 || selGenders.includes(p.dataset.gender);
+                const mSearch = name.includes(query);
+
+                if (mNote && mGender && mSearch) {
+                    p.style.display = 'block';
+                    count++;
+                } else {
+                    p.style.display = 'none';
+                }
+            });
+
+            // Sắp xếp
+            if (sortSelect && sortSelect.value !== 'default') {
+                const val = sortSelect.value;
+                products.sort((a, b) => {
+                    const pA = parseFloat(a.dataset.price);
+                    const pB = parseFloat(b.dataset.price);
+                    return val === 'price-low' ? pA - pB : pB - pA;
+                });
+                products.forEach(p => productGrid.appendChild(p));
+            }
+
+            const countDisplay = document.getElementById('product-count');
+            if (countDisplay) countDisplay.innerText = `Đang hiển thị ${count < 10 ? '0' + count : count} sản phẩm`;
+        }
+
+        // Gán sự kiện
+        searchInput.addEventListener('input', updateApp);
+        checkboxes.forEach(cb => cb.addEventListener('change', updateApp));
+        if(sortSelect) sortSelect.addEventListener('change', updateApp);
+    }
+});
+</script>
+<script>
+    window.onscroll = function() {
+        const header = document.getElementById('main-header');
+        const container = document.getElementById('header-container');
+        const logo = document.getElementById('header-logo');
+
+        if (window.pageYOffset > 50) {
+            // Khi kéo xuống: Đổi màu nền, bóp nghẹt khoảng cách
+            header.classList.add('bg-[#fcfaf5]', 'shadow-lg');
+            header.classList.remove('bg-transparent');
+            
+            container.classList.add('py-1'); 
+            container.classList.remove('py-2'); 
+            
+            logo.classList.add('h-10'); // Ép logo nhỏ lại nữa
+            logo.classList.remove('h-14');
+        } else {
+            // Khi ở trên đỉnh: Trở về trạng thái ban đầu
+            header.classList.add('bg-transparent');
+            header.classList.remove('bg-[#fcfaf5]', 'shadow-lg');
+            
+            container.classList.add('py-2'); 
+            container.classList.remove('py-1');
+            
+            logo.classList.add('h-14');
+            logo.classList.remove('h-10');
+        }
+    };
+</script>
+<script>
+    // 1. KHAI BÁO CÁC BIẾN (Lấy đúng ID từ HTML)
+    const header = document.getElementById('main-header');
+    const slider = document.getElementById('hero-slider');
+    const video = document.getElementById('heroVideo');
+    const playPauseBtn = document.getElementById('playPauseBtn');
+    const playIcon = document.getElementById('playIcon');
+    const muteBtn = document.getElementById('muteBtn');
+    const muteIcon = document.getElementById('muteIcon');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+
+    let currentIndex = 0;
+    const totalSlides = 3;
+
+    // 2. XỬ LÝ ĐỔI MÀU HEADER KHI LƯỚT
+    window.onscroll = function() {
+        if (window.pageYOffset > 50) {
+            header.classList.add('bg-[#fcfaf5]', 'py-0', 'shadow-lg');
+            header.classList.remove('bg-transparent', 'py-1');
+        } else {
+            header.classList.add('bg-transparent', 'py-1');
+            header.classList.remove('bg-[#fcfaf5]', 'py-0', 'shadow-lg');
+        }
+    };
+
+    // 3. XỬ LÝ TRƯỢT SLIDE (Khi bấm mũi tên)
+    if (nextBtn && prevBtn && slider) {
+        nextBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex + 1) % totalSlides;
+            slider.style.transform = `translateX(-${currentIndex * 100}vw)`;
+        });
+
+        prevBtn.addEventListener('click', () => {
+            currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+            slider.style.transform = `translateX(-${currentIndex * 100}vw)`;
+        });
+    }
+
+    // 4. XỬ LÝ PLAY/PAUSE VIDEO
+    if (playPauseBtn && video) {
+        playPauseBtn.addEventListener('click', () => {
+            if (video.paused) {
+                video.play();
+                playIcon.textContent = 'pause';
+            } else {
+                video.pause();
+                playIcon.textContent = 'play_arrow';
+            }
+        });
+    }
+
+    // 5. XỬ LÝ MUTE/UNMUTE
+    if (muteBtn && video) {
+        muteBtn.addEventListener('click', () => {
+            video.muted = !video.muted;
+            muteIcon.textContent = video.muted ? 'volume_off' : 'volume_up';
+        });
+    }
+</script>
+ <script src ="../JAVASCRIPT/footer.js"></script>
+</body>
+</html>
